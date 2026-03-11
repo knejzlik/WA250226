@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pitný režim - Multi-záznam</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <main class="glass-panel">
+        <header class="app-header">
+            <h1>Kava</h1>
+            <p>Přidej drinky na seznam a odešli je najednou.</p>
+        </header>
+        
+        <div class="form-group main-user-select">
+            <label for="user-select">Kdo pije?</label>
+            <select id="user-select" disabled>
+                <option value="" disabled selected>Načítám uživatele...</option>
+            </select>
+        </div>
+
+        <hr class="divider">
+
+        <div id="drink-input-list">
+        </div>
+
+       <hr class="divider">
+
+        <button type="button" id="submit-drinks-btn" class="btn-primary" disabled>
+            <span id="btn-text">🚀 Odeslat zadané drinky</span>
+        </button>
+
+        <div id="status-message" class="status-message" style="display: none;"></div>
+
+        <hr class="divider">
+
+
+        <div id="history-section" class="history-section" style="display: none;">
+            <h3>Historie pití</h3>
+            <ul id="history-list" class="drink-list">
+                <li class="empty-msg">Žádná historie k zobrazení.</li>
+            </ul>
+        </div>
+
+        
+    </main>
+</body>
+</html>
